@@ -1,0 +1,147 @@
+{
+  "allResumes": [
+    {
+      "id": "cfff",
+      "fullName": "Max Miller",
+      "location": "Belfast UK",
+      "job": "Graphic Designer",
+      "email": "max@gmail.com",
+      "phone": "+12334456890",
+      "linkedin": "https://www.linkedin.com/max-miller",
+      "github": "https://github.com/max-miller",
+      "degree": "B Tech in Computer Science",
+      "university": "MIT College of Engineering",
+      "passOut": "2021",
+      "skills": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Typography",
+        "Brand Identity Design",
+        "Layout Design",
+        "Color Theory",
+        "Creative Thinking",
+        "Visual Communication",
+        "Logo Design",
+        "Image Editing"
+      ],
+      "summary": "Creative graphic designer with expertise in visual communication, branding, and digital design. Skilled in using modern design tools to create compelling visual content."
+    },
+    {
+      "id": "150e",
+      "fullName": "Aarav Sharma",
+      "location": "Pune, India",
+      "job": "Frontend Developer",
+      "email": "arav@gmail.com",
+      "phone": "9087654321",
+      "linkedin": "https://www.linkedin.com/aarav-sharma",
+      "github": "https://github.com/aarav-sharama",
+      "degree": "B Tech in IT",
+      "university": "SRM Institute of Science and Technology",
+      "passOut": "2024",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Responsive Design",
+        "Tailwind CSS",
+        "Bootstrap",
+        "DOM Manipulation",
+        "Git"
+      ],
+      "summary": "Creative frontend developer with expertise in building responsive and user-friendly web interfaces using HTML, CSS, JavaScript, and modern frameworks. Passionate about creating engaging user experiences and optimizing web performance."
+    },
+    {
+      "id": "dd42",
+      "fullName": "Karthik Rajan",
+      "location": "Kochi",
+      "job": "React Developer",
+      "email": "karthik@gmail.com",
+      "phone": "9087654325",
+      "linkedin": "demo",
+      "github": "demo",
+      "degree": "B Tech in Computer Science",
+      "university": "SRM Institute of Science and Technology",
+      "passOut": "2024",
+      "skills": [
+        "React",
+        "JavaScript",
+        "JSX",
+        "React Hooks",
+        "Redux",
+        "Component Lifecycle",
+        "API Integration",
+        "State Management",
+        "HTML",
+        "CSS"
+      ],
+      "summary": "React developer with strong knowledge of component-based architecture, React hooks, and state management. Experienced in building fast, dynamic, and responsive web applications."
+    },
+    {
+      "id": "983c",
+      "fullName": "Kaya Haiden",
+      "location": "Boston",
+      "job": "Project Manager",
+      "email": "kaya@gmail.com",
+      "phone": "+8976543",
+      "linkedin": "demo",
+      "github": "dmeo",
+      "degree": "MBA",
+      "university": "Boston University",
+      "passOut": "2021",
+      "skills": [
+        "Project Planning",
+        "Agile Methodology",
+        "Scrum",
+        "Risk Management",
+        "Budget Management",
+        "Team Leadership",
+        "Stakeholder Communication",
+        "Time Management",
+        "Jira",
+        "Decision Making"
+      ],
+      "summary": "Project manager experienced in leading cross-functional teams and delivering projects on time and within budget. Skilled in project planning, stakeholder communication, and risk management."
+    },
+    {
+      "id": "b20c",
+      "fullName": "Ishvik Anurenj",
+      "location": "Kerala",
+      "job": "Data Scientist",
+      "email": "ishvik@gmail.com",
+      "phone": "9087654321",
+      "linkedin": "demo",
+      "github": "demo",
+      "degree": "B Tech in Computer Science",
+      "university": "MIT College of Engineering",
+      "passOut": "2024",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Statistics",
+        "Data Visualization",
+        "Pandas",
+        "NumPy",
+        "Deep Learning",
+        "Model Evaluation",
+        "Data Wrangling",
+        "SQL"
+      ],
+      "summary": "Data scientist with expertise in machine learning, statistical analysis, and predictive modeling. Skilled in transforming large datasets into actionable insights."
+    }
+  ],
+  "downloads": [
+    {
+      "id": "5d11",
+      "timeStamp": "3/18/2026, 9:19:43 AM",
+      "resumeId": "b20c",
+      "resumeImg": "blob:http://localhost:5173/34592111-6738-46b0-b058-4fd1fca83f51"
+    },
+    {
+      "id": "fcd6",
+      "timeStamp": "3/18/2026, 9:35:26 AM",
+      "resumeId": "dd42",
+      "resumeImg": "blob:http://localhost:5173/a7413bb3-2a2b-4bbc-bcec-35b2d198d34d"
+    }
+  ]
+}
