@@ -128,20 +128,199 @@
         "SQL"
       ],
       "summary": "Data scientist with expertise in machine learning, statistical analysis, and predictive modeling. Skilled in transforming large datasets into actionable insights."
+    },
+    {
+      "fullName": "Aarav Sharma",
+      "location": "Pune, India",
+      "job": "Cybersecurity Analyst",
+      "email": "arav@gmail.com",
+      "phone": "9087654321",
+      "linkedin": "https://www.linkedin.com/aarav-sharma",
+      "github": "https://github.com/aarav-sharama",
+      "degree": "B Tech in IT",
+      "university": "Boston University",
+      "passOut": "2024",
+      "skills": [
+        "Network Security",
+        "Vulnerability Assessment",
+        "Penetration Testing",
+        "Security Monitoring",
+        "Incident Response",
+        "Risk Assessment",
+        "Firewalls",
+        "Encryption",
+        "Security Compliance",
+        "Threat Analysis"
+      ],
+      "summary": "Cybersecurity analyst focused on protecting systems and networks from cyber threats. Skilled in security monitoring, vulnerability assessment, and incident response.",
+      "id": "vmiw_1S"
+    },
+    {
+      "fullName": "Max Miller",
+      "location": "Canary Islands, Italy",
+      "job": "Graphic Designer",
+      "email": "max@gmail.com",
+      "phone": "+91 98230 76543",
+      "linkedin": "https://www.linkedin.com/max",
+      "github": "https://github.com/max",
+      "degree": "B Tech in IT",
+      "university": "MIT College of Engineering",
+      "passOut": "2024",
+      "skills": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Typography",
+        "Brand Identity Design",
+        "Layout Design",
+        "Color Theory",
+        "Creative Thinking",
+        "Visual Communication",
+        "Logo Design",
+        "Image Editing"
+      ],
+      "summary": "Creative graphic designer with expertise in visual communication, branding, and digital design. Skilled in using modern design tools to create compelling visual content.",
+      "id": "NKBAfqW"
+    },
+    {
+      "fullName": "Aarav Sharma",
+      "location": "Pune, India",
+      "job": "Graphic Designer",
+      "email": "arav@gmail.com",
+      "phone": "+91 98230 76543",
+      "linkedin": "https://www.linkedin.com/aarav-sharma",
+      "github": "https://github.com/aarav-sharama",
+      "degree": "B Tech in Computer Science",
+      "university": "MIT College of Engineering",
+      "passOut": "2024",
+      "skills": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Typography",
+        "Brand Identity Design",
+        "Layout Design",
+        "Color Theory",
+        "Creative Thinking",
+        "Visual Communication",
+        "Logo Design",
+        "Image Editing"
+      ],
+      "summary": "Creative graphic designer with expertise in visual communication, branding, and digital design. Skilled in using modern design tools to create compelling visual content.",
+      "id": "QkDY15s"
+    },
+    {
+      "fullName": "Karthik Rajan",
+      "location": "Pune, India",
+      "job": "Data Scientist",
+      "email": "karthik@gmail.com",
+      "phone": "9087654312",
+      "linkedin": "https://www.linkedin.com/karthi-r",
+      "github": "https://github.com/karthik-r",
+      "degree": "MBA",
+      "university": "MIT College of Engineering",
+      "passOut": "2024",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Statistics",
+        "Data Visualization",
+        "Pandas",
+        "NumPy",
+        "Deep Learning",
+        "Model Evaluation",
+        "Data Wrangling",
+        "SQL"
+      ],
+      "summary": "Data scientist with expertise in machine learning, statistical analysis, and predictive modeling. Skilled in transforming large datasets into actionable insights.",
+      "id": "t0zVC7H"
+    },
+    {
+      "fullName": "Alexia Monte",
+      "location": "Canary Islands, Italy",
+      "job": "Data Scientist",
+      "email": "alexia@gmail.com",
+      "phone": "9087654312",
+      "linkedin": "https://www.linkedin.com/alexia",
+      "github": "https://github.com/alexia-monte",
+      "degree": "B Tech in Computer Science",
+      "university": "MIT College of Engineering",
+      "passOut": "2024",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Statistics",
+        "Data Visualization",
+        "Pandas",
+        "NumPy",
+        "Deep Learning",
+        "Model Evaluation",
+        "Data Wrangling",
+        "SQL"
+      ],
+      "summary": "Data scientist with expertise in machine learning, statistical analysis, and predictive modeling. Skilled in transforming large datasets into actionable insights.",
+      "id": "4OH5H6C"
+    },
+    {
+      "fullName": "Ishvik Anurenj",
+      "location": "Kerala",
+      "job": "DevOps Engineer",
+      "email": "ishvik@gmail.com",
+      "phone": "9087654321",
+      "linkedin": "https://www.linkedin.com/aarav-sharma",
+      "github": "https://github.com/aarav-sharama",
+      "degree": "B Tech in Computer Science",
+      "university": "MIT College of Engineering",
+      "passOut": "2024",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "AWS",
+        "Linux",
+        "Jenkins",
+        "Terraform",
+        "Git",
+        "Monitoring",
+        "Infrastructure as Code"
+      ],
+      "summary": "DevOps engineer experienced in automating deployment pipelines, managing cloud infrastructure, and improving software delivery processes through CI/CD practices.",
+      "id": "CWWXOzZ"
     }
   ],
   "downloads": [
     {
-      "id": "5d11",
-      "timeStamp": "3/18/2026, 9:19:43 AM",
-      "resumeId": "b20c",
-      "resumeImg": "blob:http://localhost:5173/34592111-6738-46b0-b058-4fd1fca83f51"
+      "timeStamp": "8/10/2026, 2:13:28 PM",
+      "resumeId": "NKBAfqW",
+      "resumeImg": "https://res.cloudinary.com/dkieulw0f/image/upload/v1786351410/zoezcopvboeicmnjesro.png",
+      "jobRole": "Graphic Designer",
+      "id": 1
     },
     {
-      "id": "fcd6",
-      "timeStamp": "3/18/2026, 9:35:26 AM",
-      "resumeId": "dd42",
-      "resumeImg": "blob:http://localhost:5173/a7413bb3-2a2b-4bbc-bcec-35b2d198d34d"
+      "timeStamp": "8/10/2026, 2:14:12 PM",
+      "resumeId": "QkDY15s",
+      "resumeImg": "https://res.cloudinary.com/dkieulw0f/image/upload/v1786351454/uvtie5ouwlrxp8ir7nok.png",
+      "jobRole": "Graphic Designer",
+      "id": 2
+    },
+    {
+      "timeStamp": "8/10/2026, 2:15:17 PM",
+      "resumeId": "t0zVC7H",
+      "resumeImg": "https://res.cloudinary.com/dkieulw0f/image/upload/v1786351519/tjfgkihmstnxqf5lppat.png",
+      "jobRole": "Data Scientist",
+      "id": 3
+    },
+    {
+      "timeStamp": "8/10/2026, 2:21:08 PM",
+      "resumeId": "4OH5H6C",
+      "resumeImg": "https://res.cloudinary.com/dkieulw0f/image/upload/v1786351871/v4zjacvpbhyosyvezeyn.png",
+      "jobRole": "Data Scientist",
+      "id": 4
+    },
+    {
+      "timeStamp": "8/10/2026, 2:22:06 PM",
+      "resumeId": "CWWXOzZ",
+      "resumeImg": "https://res.cloudinary.com/dkieulw0f/image/upload/v1786351929/ajedktudycyhmhk7noo6.png",
+      "jobRole": "DevOps Engineer",
+      "id": 5
     }
   ]
 }
